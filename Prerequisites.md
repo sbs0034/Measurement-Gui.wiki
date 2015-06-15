@@ -11,5 +11,12 @@ Welcome to the Measurment-Gui wiki!
 
 1. Run the Python setup program
 2. Add Python to the system path
-
+    * Go to Control Panel
+    * Click "System and Security" 
+    * Click "System"
+    * Click "Advanced System Settings" 
+    * Click "Environment Variables" 
+    * Find "Path" under "System Variables" 
+    * Add the location of the Python folder on your system (Typically it is "C:\Python27") by adding a ';' to the end of the variable value and then pasting the location of your Python folder. 
+3. Go to Command Prompt and type in 'python' and make sure it excepts it as a command, if it brings you to the Python shell, then you have correctly installed Python onto your system. 
 
